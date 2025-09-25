@@ -1,0 +1,58 @@
+/* style.css */
+body {
+  background: #f8f9fa;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding-top: 70px; /* مساحة للـ fixed navbar */
+}
+
+/* Navbar */
+.navbar-custom {
+  background-color: #f8f9fa !important; /* نفس لون الصفحة */
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1); /* ظل خفيف */
+}
+
+.navbar-custom .navbar-brand {
+  color: #0d6efd; /* Primary blue */
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.navbar-custom .btn {
+  border-radius: 6px;
+}
+
+/* Card */
+.card {
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  padding: 28px;
+  max-width: 560px;
+  width: 100%;
+  margin: 20px auto;
+}
+
+/* Headings */
+h2, h3 {
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+/* Todo list items */
+#todo-list li {
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+/* Completed style */
+.todo-completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* Stats */
+#todo-stats {
+  text-align: center;
+  margin-bottom: 12px;
+  color: #555;
+}
